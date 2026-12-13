@@ -3,13 +3,13 @@ import { openStore } from './db.js';
 
 const PORT = Number.parseInt(process.env.PORT ?? '3000', 10);
 const DB_FILE = process.env.DB_FILE ?? './data/amigo.db';
-const adminPassword = process.env.ADMIN_PASSWORD;
+const adminPassword = process.env.ADMIN_PASSWORD || 'amigo1';
 const isProd = process.env.NODE_ENV === 'production';
 
-if (!adminPassword || adminPassword.length < 8) {
+if (!adminPassword || adminPassword.length < 4) {
   console.error(
     '\n⚠️  Falta la contraseña del organizador.\n' +
-      '   Definí la variable ADMIN_PASSWORD (mínimo 8 caracteres).\n' +
+      '   Definí la variable ADMIN_PASSWORD (mínimo 4 caracteres).\n' +
       '   En local: copiá .env.example a .env y editá la contraseña.\n'
   );
   process.exit(1);

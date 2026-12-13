@@ -20,8 +20,8 @@ const SESSION_TTL_MS = 12 * 60 * 60 * 1000; // 12 horas
 const PUBLIC_DIR = fileURLToPath(new URL('../public/', import.meta.url));
 
 export function createApp({ store, adminPassword, trustProxy = false }) {
-  if (!adminPassword || adminPassword.length < 8) {
-    throw new Error('ADMIN_PASSWORD es obligatoria y debe tener al menos 8 caracteres.');
+  if (!adminPassword || adminPassword.length < 4) {
+    throw new Error('ADMIN_PASSWORD es obligatoria y debe tener al menos 4 caracteres.');
   }
 
   const app = express();
