@@ -1,0 +1,23 @@
+{
+  "name": "amigo-invisible",
+  "version": "1.0.0",
+  "description": "Amigo Invisible de Navidad: sorteo privado en el servidor, con base de datos persistente.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env --watch server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/*.test.js\""
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "helmet": "^9.0.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/outfit": "^5.3.1"
+  }
+}

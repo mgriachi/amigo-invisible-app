@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Amigo Invisible de Navidad · Anotate al sorteo</title>
+  <meta name="description" content="Anotate al Amigo Invisible de Navidad. Cuando se haga el sorteo, descubrí en secreto a quién le toca tu regalo.">
+  <meta name="theme-color" content="#0a2a21">
+  <meta property="og:title" content="Amigo Invisible de Navidad">
+  <meta property="og:description" content="Anotate al sorteo y descubrí en secreto a quién le regalás esta Navidad.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <main class="wrap">
+    <header class="hero">
+      <div class="emblem" id="emblem"></div>
+      <span class="eyebrow" id="event-name">Navidad</span>
+      <h1>Amigo Invisible <em>de Navidad</em></h1>
+      <p class="lead">Anotate con tu nombre y apellido. Cuando se haga el sorteo, vas a descubrir —solo vos— a quién le toca tu regalo.</p>
+      <div class="row center mt-lg" id="status-row"></div>
+    </header>
+
+    <section id="my-area" aria-live="polite"></section>
+
+    <section class="card" aria-labelledby="how-title">
+      <div class="card-head">
+        <h2 id="how-title">Cómo funciona</h2>
+        <span class="ico" id="how-icon"></span>
+      </div>
+      <ol class="how">
+        <li><strong>Anotate</strong> con tu nombre y apellido.</li>
+        <li><strong>Guardá tu enlace privado</strong>: es tu llave personal.</li>
+        <li><strong>Esperá el sorteo</strong>: el organizador lo hace en el momento justo.</li>
+        <li><strong>Descubrí en secreto</strong> a quién le vas a regalar. Nadie más puede verlo.</li>
+      </ol>
+    </section>
+
+    <section class="card gilded" aria-labelledby="people-title">
+      <div class="card-head">
+        <h2 id="people-title">Participantes</h2>
+        <span class="ico" id="people-icon"></span>
+      </div>
+      <div class="counter"><span class="num" id="count">0</span><span class="muted" id="count-label">anotados</span></div>
+      <div class="chips" id="chips"></div>
+      <p class="empty" id="empty">Todavía no hay nadie anotado. ¡Sé la primera persona!</p>
+    </section>
+
+    <footer class="foot">
+      <a href="/mi" id="link-mi">Ya me anoté: ver mi resultado</a>
+      <span class="sep">·</span>
+      <a href="/admin" id="link-admin">Organizador</a>
+    </footer>
+  </main>
+
+  <script type="module" src="/js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# Despliegue con un clic en Render (https://render.com) usando "Blueprints".
+# Incluye un disco persistente para la base de datos SQLite.
+services:
+  - type: web
+    name: amigo-invisible
+    runtime: docker
+    plan: starter          # los discos persistentes requieren un plan de pago
+    healthCheckPath: /api/state
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false        # Render te la pide al crear el servicio
+      - key: NODE_ENV
+        value: production
+      - key: DB_FILE
+        value: /data/amigo.db
+    disk:
+      name: amigo-data
+      mountPath: /data
+      sizeGB: 1
